@@ -57,7 +57,7 @@ envelope.addEventListener('click', (event) => {
   envelope.classList.add('is-opening');
   const openingAnimations = envelopeLetter.getAnimations?.() ?? [];
   Promise.allSettled(openingAnimations.map((animation) => animation.finished)).then(() => {
-    window.setTimeout(showInvitation, 2500);
+    window.setTimeout(showInvitation, 1500);
   });
 });
 
